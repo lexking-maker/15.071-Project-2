@@ -1,0 +1,308 @@
+{
+  "pick": 26,
+  "cap_space": 11690873.0,
+  "class_picks": [
+    26,
+    58,
+    90,
+    122,
+    154,
+    186,
+    218
+  ],
+  "needs": {
+    "QB": {
+      "need": 0.0,
+      "target_depth": 2,
+      "core_depth": 4.0,
+      "aging_or_expiring": 0,
+      "source": "computed"
+    },
+    "RB": {
+      "need": 0.0,
+      "target_depth": 3,
+      "core_depth": 5.4,
+      "aging_or_expiring": 0,
+      "source": "computed"
+    },
+    "WR": {
+      "need": 0.08,
+      "target_depth": 5,
+      "core_depth": 8.8,
+      "aging_or_expiring": 1,
+      "source": "computed"
+    },
+    "TE": {
+      "need": 0.1333,
+      "target_depth": 3,
+      "core_depth": 5.4,
+      "aging_or_expiring": 1,
+      "source": "computed"
+    },
+    "OL": {
+      "need": 0.0,
+      "target_depth": 8,
+      "core_depth": 13.4,
+      "aging_or_expiring": 0,
+      "source": "computed"
+    },
+    "DE": {
+      "need": 0.0,
+      "target_depth": 4,
+      "core_depth": 4.4,
+      "aging_or_expiring": 0,
+      "source": "computed"
+    },
+    "DT": {
+      "need": 0.1,
+      "target_depth": 4,
+      "core_depth": 5.0,
+      "aging_or_expiring": 1,
+      "source": "computed"
+    },
+    "LB": {
+      "need": 0.1,
+      "target_depth": 4,
+      "core_depth": 6.6,
+      "aging_or_expiring": 1,
+      "source": "computed"
+    },
+    "CB": {
+      "need": 0.08,
+      "target_depth": 5,
+      "core_depth": 5.4,
+      "aging_or_expiring": 1,
+      "source": "computed"
+    },
+    "S": {
+      "need": 0.0,
+      "target_depth": 3,
+      "core_depth": 5.4,
+      "aging_or_expiring": 0,
+      "source": "computed"
+    }
+  },
+  "ranked_top10": [
+    {
+      "label": "Xavier Gilliam (DT, Tennessee)",
+      "pos": "DT",
+      "consensus_rank": 26,
+      "board_rank": 1,
+      "board_score": 1.0,
+      "need": 0.1,
+      "value_score": 0.0258,
+      "news_adj": 0.0,
+      "score": 0.6226
+    },
+    {
+      "label": "A'Mauri Washington (DT, Oregon)",
+      "pos": "DT",
+      "consensus_rank": 27,
+      "board_rank": 2,
+      "board_score": 0.8889,
+      "need": 0.1,
+      "value_score": 0.3104,
+      "news_adj": 0.0,
+      "score": 0.5844
+    },
+    {
+      "label": "Boubacar Traore (DE, Notre Dame)",
+      "pos": "DE",
+      "consensus_rank": 28,
+      "board_rank": 3,
+      "board_score": 0.7778,
+      "need": 0.0,
+      "value_score": 0.0258,
+      "news_adj": 0.0,
+      "score": 0.4692
+    },
+    {
+      "label": "Yhonzae Pierre (DE, Alabama)",
+      "pos": "DE",
+      "consensus_rank": 29,
+      "board_rank": 4,
+      "board_score": 0.6667,
+      "need": 0.0,
+      "value_score": 0.0258,
+      "news_adj": 0.0,
+      "score": 0.4026
+    },
+    {
+      "label": "Princewill Umanmielen (DE, LSU)",
+      "pos": "DE",
+      "consensus_rank": 30,
+      "board_rank": 5,
+      "board_score": 0.5556,
+      "need": 0.0,
+      "value_score": 0.0258,
+      "news_adj": 0.0,
+      "score": 0.3359
+    },
+    {
+      "label": "Will Heldt (DE, Clemson)",
+      "pos": "DE",
+      "consensus_rank": 31,
+      "board_rank": 6,
+      "board_score": 0.4444,
+      "need": 0.0,
+      "value_score": -0.1066,
+      "news_adj": 0.0,
+      "score": 0.256
+    },
+    {
+      "label": "Jamari Johnson (TE, Oregon)",
+      "pos": "TE",
+      "consensus_rank": 33,
+      "board_rank": 8,
+      "board_score": 0.2222,
+      "need": 0.1333,
+      "value_score": -0.4885,
+      "news_adj": 0.0,
+      "score": 0.1111
+    },
+    {
+      "label": "Kewan Lacy (RB, Ole Miss)",
+      "pos": "RB",
+      "consensus_rank": 32,
+      "board_rank": 7,
+      "board_score": 0.3333,
+      "need": 0.0,
+      "value_score": -0.0869,
+      "news_adj": -0.0948,
+      "score": 0.0965
+    },
+    {
+      "label": "Jaylen McClain (S, Ohio State)",
+      "pos": "S",
+      "consensus_rank": 35,
+      "board_rank": 10,
+      "board_score": 0.0,
+      "need": 0.0,
+      "value_score": 0.0258,
+      "news_adj": 0.0,
+      "score": 0.0026
+    },
+    {
+      "label": "Trevor Goosby (OT, Texas)",
+      "pos": "OT",
+      "consensus_rank": 34,
+      "board_rank": 9,
+      "board_score": 0.1111,
+      "need": 0.0,
+      "value_score": 0.2427,
+      "news_adj": -0.1659,
+      "score": -0.0749
+    }
+  ],
+  "cap": {
+    "pick": 26,
+    "four_year_total": 19276668,
+    "year1_cap_hit": 3294584,
+    "cost_basis": "published",
+    "class_year1_total": 9141812,
+    "cap_space": 11690873,
+    "feasible_pick": true,
+    "feasible_class": true,
+    "space_after_class": 2549061
+  },
+  "trace": [
+    {
+      "tool": "value_estimates",
+      "n": 10
+    },
+    {
+      "tool": "score_candidates",
+      "weights": {
+        "board": 0.6,
+        "need": 0.2,
+        "val": 0.1
+      }
+    },
+    {
+      "tool": "cap_check",
+      "pick": 26,
+      "four_year_total": 19276668,
+      "year1_cap_hit": 3294584,
+      "cost_basis": "published",
+      "class_year1_total": 9141812,
+      "cap_space": 11690873,
+      "feasible_pick": true,
+      "feasible_class": true,
+      "space_after_class": 2549061
+    }
+  ],
+  "pick_sensitivity": {
+    "16": {
+      "top3": [
+        "Elijah Paige (OT, USC)",
+        "Kade Pieper (OL, Iowa)",
+        "Jadan Baugh (RB, Florida)"
+      ],
+      "cap": {
+        "pick": 16,
+        "four_year_total": 22344604,
+        "year1_cap_hit": 3678076,
+        "cost_basis": "published",
+        "class_year1_total": 9791372,
+        "cap_space": 11690873,
+        "feasible_pick": true,
+        "feasible_class": true,
+        "space_after_class": 1899501
+      }
+    },
+    "20": {
+      "top3": [
+        "Ellis Robinson IV (CB, Georgia)",
+        "Kelley Jones (CB, Mississippi State)",
+        "Trey'Dez Green (TE, LSU)"
+      ],
+      "cap": {
+        "pick": 20,
+        "four_year_total": 20810658,
+        "year1_cap_hit": 3486332,
+        "cost_basis": "published",
+        "class_year1_total": 9478653,
+        "cap_space": 11690873,
+        "feasible_pick": true,
+        "feasible_class": true,
+        "space_after_class": 2212220
+      }
+    },
+    "26": {
+      "top3": [
+        "Xavier Gilliam (DT, Tennessee)",
+        "A'Mauri Washington (DT, Oregon)",
+        "Boubacar Traore (DE, Notre Dame)"
+      ],
+      "cap": {
+        "pick": 26,
+        "four_year_total": 19276668,
+        "year1_cap_hit": 3294584,
+        "cost_basis": "published",
+        "class_year1_total": 9141812,
+        "cap_space": 11690873,
+        "feasible_pick": true,
+        "feasible_class": true,
+        "space_after_class": 2549061
+      }
+    },
+    "30": {
+      "top3": [
+        "Princewill Umanmielen (DE, LSU)",
+        "Will Heldt (DE, Clemson)",
+        "Jamari Johnson (TE, Oregon)"
+      ],
+      "cap": {
+        "pick": 30,
+        "four_year_total": 17474424,
+        "year1_cap_hit": 3069303,
+        "cost_basis": "published",
+        "class_year1_total": 8839111,
+        "cap_space": 11690873,
+        "feasible_pick": true,
+        "feasible_class": true,
+        "space_after_class": 2851762
+      }
+    }
+  }
+}

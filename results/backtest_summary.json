@@ -1,0 +1,208 @@
+{
+  "settings": {
+    "k": 10,
+    "weights": {
+      "board": 0.6,
+      "need": 0.2,
+      "val": 0.1
+    },
+    "years": [
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "bootstrap_resamples": 10000,
+    "seed": 7
+  },
+  "value_model_validation": {
+    "train": "2003-2014",
+    "test": "2015-2018",
+    "n_test": 1018,
+    "r2_vs_zero_residual_all": 0.010273564989473183,
+    "corr_all": 0.14688017814755894,
+    "n_test_top100": 400,
+    "r2_vs_zero_residual_top100": 0.0072221384478829975,
+    "corr_top100": 0.15281861568285013
+  },
+  "all": {
+    "n_picks": 35,
+    "chiefs_actual": {
+      "mean_av_norm": 1.2648329152641502,
+      "share_at_or_above_class_avg": 0.5714285714285714
+    },
+    "agent": {
+      "mean_av_norm": 1.3203615396389055,
+      "share_at_or_above_class_avg": 0.5428571428571428
+    },
+    "agent_need_only": {
+      "mean_av_norm": 1.3248277109966509,
+      "share_at_or_above_class_avg": 0.5714285714285714
+    },
+    "agent_value_only": {
+      "mean_av_norm": 1.293091177942314,
+      "share_at_or_above_class_avg": 0.5142857142857142
+    },
+    "random_top_k": {
+      "mean_av_norm": 0.9875355142191055,
+      "share_at_or_above_class_avg": 0.45714285714285713
+    },
+    "oracle_top_k": {
+      "mean_av_norm": 2.547973722994459,
+      "share_at_or_above_class_avg": 0.8857142857142857
+    },
+    "agent_minus_actual": {
+      "mean_diff": 0.05552862437475504,
+      "ci95": [
+        -0.17213640643624584,
+        0.29727445238232225
+      ],
+      "wins": 5,
+      "ties": 24,
+      "losses": 6,
+      "deviations": 11,
+      "mean_diff_on_deviations": 0.17668198664694784
+    }
+  },
+  "primary_2019_2021": {
+    "n_picks": 18,
+    "chiefs_actual": {
+      "mean_av_norm": 1.3422941540616284,
+      "share_at_or_above_class_avg": 0.6111111111111112
+    },
+    "agent": {
+      "mean_av_norm": 1.409011028553083,
+      "share_at_or_above_class_avg": 0.5555555555555556
+    },
+    "agent_need_only": {
+      "mean_av_norm": 1.3422941540616284,
+      "share_at_or_above_class_avg": 0.6111111111111112
+    },
+    "agent_value_only": {
+      "mean_av_norm": 1.409011028553083,
+      "share_at_or_above_class_avg": 0.5555555555555556
+    },
+    "random_top_k": {
+      "mean_av_norm": 0.9186625265673237,
+      "share_at_or_above_class_avg": 0.3888888888888889
+    },
+    "oracle_top_k": {
+      "mean_av_norm": 2.4827364350308536,
+      "share_at_or_above_class_avg": 0.8333333333333334
+    },
+    "agent_minus_actual": {
+      "mean_diff": 0.06671687449145461,
+      "ci95": [
+        -0.16589213833518807,
+        0.3353200796854092
+      ],
+      "wins": 2,
+      "ties": 13,
+      "losses": 3,
+      "deviations": 5,
+      "mean_diff_on_deviations": 0.24018074816923654
+    }
+  },
+  "secondary_2022_2023": {
+    "n_picks": 17,
+    "chiefs_actual": {
+      "mean_av_norm": 1.182815133007997,
+      "share_at_or_above_class_avg": 0.5294117647058824
+    },
+    "agent": {
+      "mean_av_norm": 1.2264973749062467,
+      "share_at_or_above_class_avg": 0.5294117647058824
+    },
+    "agent_need_only": {
+      "mean_av_norm": 1.306333830104322,
+      "share_at_or_above_class_avg": 0.5294117647058824
+    },
+    "agent_value_only": {
+      "mean_av_norm": 1.1703525125897354,
+      "share_at_or_above_class_avg": 0.47058823529411764
+    },
+    "random_top_k": {
+      "mean_av_norm": 1.060459854085698,
+      "share_at_or_above_class_avg": 0.5294117647058824
+    },
+    "oracle_top_k": {
+      "mean_av_norm": 2.6170484984853353,
+      "share_at_or_above_class_avg": 0.9411764705882353
+    },
+    "agent_minus_actual": {
+      "mean_diff": 0.04368224189824964,
+      "ci95": [
+        -0.3381446942910298,
+        0.4398904059885249
+      ],
+      "wins": 3,
+      "ties": 11,
+      "losses": 3,
+      "deviations": 6,
+      "mean_diff_on_deviations": 0.12376635204504065
+    }
+  },
+  "needs_by_year": {
+    "2019": {
+      "QB": 0.0,
+      "RB": 0.2,
+      "WR": 0.0,
+      "TE": 0.0,
+      "OL": 0.0,
+      "DE": 0.0,
+      "DT": 0.0,
+      "LB": 0.1,
+      "CB": 0.0,
+      "S": 0.0
+    },
+    "2020": {
+      "QB": 0.0,
+      "RB": 0.2,
+      "WR": 0.0,
+      "TE": 0.0,
+      "OL": 0.05,
+      "DE": 0.0,
+      "DT": 0.0,
+      "LB": 0.0,
+      "CB": 0.0,
+      "S": 0.0
+    },
+    "2021": {
+      "QB": 0.0,
+      "RB": 0.2,
+      "WR": 0.0,
+      "TE": 0.1333,
+      "OL": 0.12,
+      "DE": 0.04,
+      "DT": 0.0,
+      "LB": 0.1,
+      "CB": 0.0,
+      "S": 0.1333
+    },
+    "2022": {
+      "QB": 0.2,
+      "RB": 0.36,
+      "WR": 0.0,
+      "TE": 0.1333,
+      "OL": 0.0,
+      "DE": 0.0,
+      "DT": 0.1,
+      "LB": 0.22,
+      "CB": 0.512,
+      "S": 0.0
+    },
+    "2023": {
+      "QB": 0.0,
+      "RB": 0.1333,
+      "WR": 0.0,
+      "TE": 0.2533,
+      "OL": 0.0,
+      "DE": 0.0,
+      "DT": 0.1,
+      "LB": 0.0,
+      "CB": 0.0,
+      "S": 0.0
+    }
+  }
+}

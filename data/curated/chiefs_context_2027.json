@@ -1,0 +1,59 @@
+{
+  "as_of": "2026-12-08",
+  "record_note": "Chiefs 9-3 entering Week 14 per NFL.com / CBS / Yahoo coverage; ~99% playoff odds (NFL Next Gen Stats).",
+  "assumed_pick_slot": 26,
+  "pick_slot_note": "ASSUMPTION. A ~12-5 team typically picks in the 20s; a PFF mock simulator placed the Chiefs at #26. Spotrac still shows placeholder picks R1 #16 .. R7 #217 (not in cap totals), which is stale. Sensitivity to pick slot is reported.",
+  "assumed_class_picks": [
+    26,
+    58,
+    90,
+    122,
+    154,
+    186,
+    218
+  ],
+  "class_picks_note": "ASSUMPTION: own picks in every round at the slot-26 pattern. Traded picks and compensatory picks (NFL Network projected one 4th and two 7ths) are not modelled.",
+  "cap": {
+    "nfl_cap_2027": 323000000,
+    "chiefs_commitments_2027": 311309127,
+    "chiefs_cap_space_2027": 11690873,
+    "dead_cap": 0,
+    "largest_hits": {
+      "Patrick Mahomes (QB)": 85253888,
+      "Chris Jones (DL)": 38100000,
+      "Trey Smith (G)": 27995277,
+      "Creed Humphrey (C)": 21600000,
+      "Nick Bolton (LB)": 19250000,
+      "Kenneth Walker III (RB)": 18683333
+    },
+    "source": "Spotrac, Chiefs 2027 financial summary (stored copy fetched 2026-12-08; picks excluded from totals)",
+    "url": "https://www.spotrac.com/nfl/kansas-city-chiefs/overview/_/year/2027",
+    "caveat": "Commitments will change with extensions (e.g. Rashee Rice, contract year), cuts and restructures before the draft."
+  },
+  "expiring_or_unreliable_vets": {
+    "Travis Kelce": "Age 37 in 2026, signed one year; contract and retirement status uncertain (FantasyPros, Feb 2026).",
+    "Rashee Rice": "Final year of rookie deal and off-field/legal concerns (FantasyPros, SI)."
+  },
+  "context_sources": [
+    {
+      "label": "FantasyPros Chiefs needs",
+      "url": "https://www.fantasypros.com/2026/02/2026-nfl-draft-team-needs-predictions-chiefs/amp/"
+    },
+    {
+      "label": "SI: Chiefs positional needs after free agency",
+      "url": "https://www.si.com/nfl/chiefs/onsi/ranking-kansas-city-positional-needs-after-first-free-agency-wave"
+    },
+    {
+      "label": "NFL.com Week 14 probabilities",
+      "url": "https://www.nfl.com/news/nfl-postseason-probabilities-how-week-14-can-impact-afc-nfc-playoff-picture"
+    },
+    {
+      "label": "ClutchPoints PFF mock simulator (Chiefs at #26)",
+      "url": "https://clutchpoints.com/nfl/kansas-city-chiefs/chiefs-way-too-early-2027-nfl-draft-according-to-pff-mock-draft-simulator"
+    }
+  ],
+  "blocked_groups": [
+    "QB"
+  ],
+  "blocked_groups_note": "Franchise quarterback under contract: Patrick Mahomes carries an $85.25M 2027 cap hit (Spotrac). The agent will not draft a quarterback at this slot; staff can clear this list."
+}
